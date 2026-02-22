@@ -2,6 +2,13 @@
 
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Phosphor Icons](https://img.shields.io/badge/Phosphor_Icons-3D1C23?style=for-the-badge&logo=phosphor-icons&logoColor=white)
+![Roboto](https://img.shields.io/badge/Roboto-000000?style=for-the-badge&logo=google-fonts&logoColor=white)
+
+<br>
+
+<img src="images/project.png" alt="Preview do Portfolio">
+
  
 Página para **perfil de viagens** inspirado em redes sociais, onde o usuário exibe dados pessoais, estatísticas de viagem e uma galeria responsiva de fotos, construída com HTML5 e Tailwind CSS via CDN no navegador.
 
